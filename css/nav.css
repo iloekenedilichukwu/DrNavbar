@@ -1,0 +1,52 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+}
+header {
+    background-color: blue;
+    padding: 15px 0;
+}
+.logo h2 {
+    color: white;
+}
+nav a {
+    color: white;
+    margin-left: 50px;
+    font-weight: 500;
+    text-decoration: none;
+}
+nav a .button {
+    background-color: blueviolet;
+    padding: 6px 12px;
+    border-radius: 5px;
+}
+.menu-icon {
+    display: none;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+}
+@media ( max-width: 768px) {
+    nav {
+        display: none;
+        flex-direction: column;
+        background: #1e3c72;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        text-align: center;
+    }
+    nav a {
+    display: block;
+    margin: 15px 0;
+}
+.menu-icon {
+    display: block;
+}
+}
+

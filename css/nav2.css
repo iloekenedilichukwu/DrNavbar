@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header {
+    background-color: blue;
+    padding: 15px 0;
+}
+.logo h2 {
+    color: white;
+}
+header nav {
+    display: flex;
+    gap: 50px;
+}
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 6px 12px;
+    /* margin-right: 50px; */
+    /* margin-left: 50px; */   
+}
+header nav a.button {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 6px 12px;
+    border-radius: 12px;
+}
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    /* padding: 6px 12px; */
+    border-radius: 12px;
+}
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 60px;
+}
+.demo-box {
+    width: 400px;
+    margin: 50px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    border-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.demo-header {
+    padding: 15px 20px;
+    background-color: blue;
+    color: white;
+    display: flex;
+    /* max-width: 220px;
+    width: 90%; */
+    justify-content: space-between;
+    align-items: center;
+}
+.demo-header img {
+    filter: invert(1);
+    cursor: pointer;
+    width: 20px;
+}
+.demo-menu {
+    background-color: rgb(24, 39, 40);
+}
+ .demo-menu nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.demo-menu nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+}
+.demo-menu nav a.button {
+   color: blue;
+}
+.demo-menu a:hover {background-color: darkblue;}
+
+.text h1 {
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: blue;
+}
